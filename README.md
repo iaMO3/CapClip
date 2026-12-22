@@ -2,10 +2,10 @@
 
 # CapClip
 
-**A free, open-source Windows clip editor for video editors, content creators, clippers, and YouTubers.** Turn recordings into highlights with timeline trimming, precise cuts, sound controls, music, and quick local exports.
+**A free, open-source Windows clip editor for video editors, content creators, clippers, and YouTubers.** The desktop editor is built in Rust with a compact native interface and bundled FFmpeg media tools. Turn recordings into highlights with timeline trimming, precise cuts, sound controls, music, and quick local exports.
 
 <p align="center">
-  <a href="https://github.com/iaMO3/CapClip/releases/download/v1.0.0/CapClip-1.0.0-Windows-x64-Setup.exe"><img src="docs/site-assets/download.svg" width="250" alt="Download CapClip for Windows x64"></a>
+  <a href="https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-2.0.0-Windows-x64-Setup.exe"><img src="docs/site-assets/download.svg" width="250" alt="Download CapClip for Windows x64"></a>
 </p>
 <p align="center"><a href="https://iamo3.github.io/CapClip/">Product website</a> · <a href="https://iamo3.github.io/CapClip/#tour">Interactive app tour</a> · <a href="#quick-start">Quick start</a> · <a href="https://github.com/iaMO3/CapClip/releases/latest">Releases</a></p>
 
@@ -31,7 +31,7 @@ These are screenshots of the actual Windows application. The demo footage uses o
 
 ## Quick start
 
-1. Download the [Windows x64 setup](https://github.com/iaMO3/CapClip/releases/latest) and install CapClip. The installer includes FFmpeg and the application runtime. It is currently unsigned.
+1. Download the [Windows x64 setup](https://github.com/iaMO3/CapClip/releases/latest) and install CapClip. The native Rust installer includes FFmpeg and its required libraries. No .NET or Rust runtime installation is required. It is currently unsigned.
 2. Launch CapClip from the Desktop or Start menu. Drag in a video or audio file or choose **Open media**.
 3. Drag the start and end handles or split sections on the timeline. Preview the selection and adjust music, volume, fades, and playback speed as needed.
 4. Click **Save clip** to export. By default, the clip is saved as a separate file next to the source.
@@ -72,28 +72,27 @@ The editor supports numerous video and audio formats through FFmpeg. Fast cuts c
 
 ## Downloads
 
-CapClip 1.0.0 is a self-contained 64-bit Windows release.
+CapClip 2.0.0 is the native Rust edition for Windows x64. The previous [1.0.0 release](https://github.com/iaMO3/CapClip/releases/tag/v1.0.0) remains available.
 
-- [CapClip Windows x64 installer](https://github.com/iaMO3/CapClip/releases/download/v1.0.0/CapClip-1.0.0-Windows-x64-Setup.exe)
-- [FFmpeg source snapshot, build information and license](https://github.com/iaMO3/CapClip/releases/download/v1.0.0/CapClip-FFmpeg-9.1-Source.zip)
-- [SHA-256 checksums](https://github.com/iaMO3/CapClip/releases/download/v1.0.0/CapClip-SHA256SUMS.txt)
+- [CapClip Windows x64 installer](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-2.0.0-Windows-x64-Setup.exe)
+- [FFmpeg source snapshot, build information and license](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-FFmpeg-9.1-Source.zip)
+- [SHA-256 checksums](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-SHA256SUMS.txt)
 
 ## Build from source
 
-CapClip is a focused derivative of Filee 2.7.0. Build it using the .NET 10 SDK. For the Windows installer, use NSIS and an FFmpeg Windows shared build with its accompanying licenses and DLLs.
+CapClip 2.0 uses Rust, egui, and external FFmpeg processes. Install the Windows MSVC Rust toolchain and Visual Studio C++ build tools to compile it. For the Windows installer, use NSIS and the documented FFmpeg shared build.
 
 ```powershell
-.\build\capclip\Build-CapClip.ps1 -FFmpegDirectory "C:\path\to\ffmpeg" -NsisCompiler "C:\path\to\makensis.exe"
+.\build\capclip\Build-Native.ps1 -FFmpegDirectory "C:\path\to\ffmpeg" -NsisCompiler "C:\path\to\makensis.exe"
 ```
 
-For a development publish and original upstream information, see [CAPCLIP.md](CAPCLIP.md) and [the upstream README](README.upstream.md). The internal application assembly name is retained for Avalonia resource compatibility.
-
+See [native/README.md](native/README.md) for the native build and test instructions. The original Filee-derived 1.x implementation is retained in the repository and documented in [CAPCLIP.md](CAPCLIP.md).
 ## Contributing
 
 Have a reproducible issue or a workflow improvement in mind? Open an [issue](https://github.com/iaMO3/CapClip/issues) with your Windows version, CapClip version, file format, and steps to reproduce. Please avoid uploading private recordings or logs containing personal file paths.
 
 ## Credits and licensing
 
-CapClip is by **MO3**, with Digital Rise branding. Its editing engine and associated code are based on [Filee](https://github.com/KnifeLemon/Filee) by Myeonggu Kim (KnifeLemon) and its contributors, licensed under MIT. The original copyright and source license remain in [LICENSE](LICENSE). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for dependency notices.
+CapClip is by **MO3**, with Digital Rise branding. The earlier editor and its design are derived from [Filee](https://github.com/KnifeLemon/Filee) by Myeonggu Kim (KnifeLemon) and its contributors, licensed under MIT. The original copyright and source license remain in [LICENSE](LICENSE). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for dependency notices.
 
 The Windows installer bundles an unmodified Gyan FFmpeg 9.1 shared build under GPLv3. FFmpeg's build README, license, and exact source revision are linked in [CAPCLIP.md](CAPCLIP.md), and its source archive is available in the release assets. FFmpeg is invoked as an external program. The project is independent of YouTube and the other platforms creators publish to.

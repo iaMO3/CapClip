@@ -1,0 +1,27 @@
+[package]
+name = "capclip"
+version = "2.0.0"
+edition = "2024"
+license = "MIT"
+authors = ["MO3"]
+repository = "https://github.com/iaMO3/CapClip"
+description = "A focused native video and audio clip editor"
+
+[dependencies]
+anyhow = "1"
+eframe = { version = "=0.33.3", default-features = false, features = ["default_fonts", "glow", "x11"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+rodio = { version = "0.20.1", default-features = false }
+rfd = { version = "0.15", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+winreg = "0.56"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+strip = true
+opt-level = 2
+lto = false
+codegen-units = 16

@@ -150,3 +150,9 @@ to each service.
 The optional JSON recipes in `docs/themes/` adapt palette data from Catppuccin, Nord, Dracula and VS Code's classic
 Monokai theme. Their source links, colour adjustments and copyright/license notices are in
 [docs/themes/NOTICE.md](docs/themes/NOTICE.md). These are documentation examples, not runtime dependencies.
+
+## CapClip 2.0 native edition
+
+The native edition uses Rust libraries including eframe/egui, image, rodio, rfd, serde and winreg. The installer includes the dependency inventory and applicable license files in its rust-licenses directory. Font notices for egui's bundled fonts are included there as well. Windows system fonts are loaded from the operating system when available.
+
+FFmpeg remains a separate, unmodified executable with its accompanying shared libraries and license.
