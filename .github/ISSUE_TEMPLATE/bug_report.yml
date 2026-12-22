@@ -1,0 +1,22 @@
+name: Bug report
+description: Report an issue with CapClip
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: CapClip version and Windows version
+      placeholder: CapClip 1.0.0, Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: What happened?
+      description: Include the steps, file format and expected result. Use a synthetic clip when possible, and remove personal data from logs.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional details or screenshots

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101419">
+  <meta name="description" content="CapClip is a free, open-source Windows clip editor for video editors, content creators, clippers and YouTubers. Trim, cut, add music and save highlights locally.">
+  <meta property="og:title" content="CapClip · Make the cut">
+  <meta property="og:description" content="A focused Windows clip editor for creators. Fast cuts, precise trims, music, and zero uploads.">
+  <meta property="og:image" content="https://iamo3.github.io/CapClip/site-assets/cover.webp">
+  <meta property="og:url" content="https://iamo3.github.io/CapClip/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="site-assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="tour.js"></script>
+  <title>CapClip · Make the cut | MO3</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a class="brand" href="./" aria-label="CapClip home"><img src="site-assets/icon.png" alt="" width="36" height="36"> <span>CapClip<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation"><a href="#tour">App tour</a><a href="#features">Features</a><a href="#workflow">How it works</a></nav>
+    <div class="nav-end"><a class="github" href="https://github.com/iaMO3/CapClip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2.5m12 4v-3.2c0-.9.3-1.4.7-1.8 2.3-.3 4.8-1.1 4.8-5.3 0-1.2-.4-2.1-1.1-2.9.1-.3.5-1.3-.1-2.8 0 0-.9-.3-2.9 1.1a11 11 0 0 0-5.4 0C9 3.7 8.1 4 8.1 4c-.6 1.5-.2 2.5-.1 2.8-.7.8-1.1 1.7-1.1 2.9 0 4.2 2.5 5 4.8 5.3-.3.3-.7.8-.7 1.7v3.8"/></svg><span>GitHub</span></a><a class="nav-download" href="#download">Download <span aria-hidden="true">↗</span></a></div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> FREE & OPEN SOURCE · BY MO3</p>
+        <h1 id="hero-title">Make<br>the <em>cut.</em></h1>
+        <p class="lede">Capture the moment. Cut it down. Share the highlight. CapClip is a focused clip editor built for video editors, content creators, clippers and YouTubers.</p>
+        <div class="hero-actions"><a class="button primary" href="https://github.com/iaMO3/CapClip/releases/download/v1.0.0/CapClip-1.0.0-Windows-x64-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg>Download for Windows</a><a class="button secondary" href="#playground">Try the editor <span aria-hidden="true">↓</span></a></div>
+        <p class="version">Windows x64 <span>·</span> v1.0.0 <span>·</span> Works offline</p>
+      </div>
+      <div class="hero-art" aria-label="CapClip editing a sample gaming highlight">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="art-light" aria-hidden="true"></div>
+        <div class="hero-screen"><div class="screen-edge"><span class="screen-led"></span><span>CapClip — Clip editor</span><span class="screen-right">16:9 <i></i></span></div><img src="site-assets/editor-dark.webp" alt="CapClip dark editor with a video preview, trim range, timeline, waveform and editing controls" width="1216" height="856" fetchpriority="high"></div>
+        <div class="art-caption"><span class="caption-icon" aria-hidden="true">✂</span><span><strong>Fast cut</strong><small>Save highlights in moments</small></span><span class="caption-mark" aria-hidden="true">↗</span></div>
+      </div>
+    </section>
+    <div class="audiences wrap" aria-label="Who CapClip is for"><span>BUILT FOR YOUR WORKFLOW</span><div>Video editors</div><div>Content creators</div><div>Clippers</div><div>YouTubers</div></div>
+    <section class="section wrap" id="tour" aria-labelledby="tour-title">
+      <div class="section-head"><div><p class="eyebrow"><span class="rule"></span> INSIDE CAPCLIP</p><h2 id="tour-title">Your timeline.<br>Your moment.</h2></div><p>Work through a recording frame by frame, find a clean start and end, then save a ready-to-use clip.</p></div>
+      <div class="tour-card">
+        <div class="tour-tabs" role="tablist" aria-label="CapClip interface previews">
+          <button id="tab-dark" role="tab" aria-selected="true" aria-controls="panel-dark"><span class="tab-icon" aria-hidden="true">◐</span> Dark editor</button>
+          <button id="tab-light" role="tab" aria-selected="false" aria-controls="panel-light" tabindex="-1"><span class="tab-icon" aria-hidden="true">☀</span> Light editor</button>
+          <button id="tab-launcher" role="tab" aria-selected="false" aria-controls="panel-launcher" tabindex="-1"><span class="tab-icon" aria-hidden="true">↥</span> Quick launch</button>
+          <button id="tab-languages" role="tab" aria-selected="false" aria-controls="panel-languages" tabindex="-1"><span class="tab-icon" aria-hidden="true">◎</span> Languages</button>
+        </div>
+        <article id="panel-dark" class="tour-panel" role="tabpanel" aria-labelledby="tab-dark"><div class="tour-info"><h3>Find the perfect frame.</h3><p>Preview your footage, trim the range, split sequences, mix sound and save the highlight.</p></div><a class="shot" href="site-assets/editor-dark.webp"><img src="site-assets/editor-dark.webp" alt="Dark clip editor with preview, video and audio tracks, and export controls" width="1216" height="856" loading="lazy"></a></article>
+        <article id="panel-light" class="tour-panel" role="tabpanel" aria-labelledby="tab-light" hidden><div class="tour-info"><h3>Make it yours.</h3><p>Slide between Light, Automatic and Dark. Choose English, French, Arabic or Spanish.</p></div><a class="shot" href="site-assets/editor-light.webp"><img src="site-assets/editor-light.webp" alt="Light clip editor with a blue-accented timeline and edit controls" width="1216" height="856" loading="lazy"></a></article>
+        <article id="panel-languages" class="tour-panel" role="tabpanel" aria-labelledby="tab-languages" hidden><div class="tour-info"><h3>Edit in your language.</h3><p>Switch instantly between English, French, Arabic and Spanish with the compact language slider. Arabic supports right-to-left layout.</p></div><a class="shot" href="site-assets/editor-arabic.webp"><img src="site-assets/editor-arabic.webp" alt="CapClip clip editor in Arabic with right-to-left controls and video timeline" width="1216" height="856" loading="lazy"></a><div class="language-links"><a href="site-assets/editor-french.webp">French editor ↗</a><a href="site-assets/editor-arabic.webp">Arabic editor ↗</a></div></article>
+        <article id="panel-launcher" class="tour-panel" role="tabpanel" aria-labelledby="tab-launcher" hidden><div class="tour-info"><h3>Open and edit.</h3><p>Drop a video or audio file or use the file picker. Your clips are saved locally next to the source by default.</p></div><a class="shot launcher-shot" href="site-assets/launcher.webp"><img src="site-assets/launcher.webp" alt="CapClip's drag and drop launcher with icon-only theme slider" width="720" height="495" loading="lazy"></a></article>
+      </div>
+    </section>
+    <section class="section wrap playground-section" id="playground" aria-labelledby="demo-title">
+      <div class="section-head"><div><p class="eyebrow"><span class="rule"></span> INTERACTIVE EDITOR</p><h2 id="demo-title">Try CapClip<br>right here.</h2></div><p>Work with a sample recording in a browser version of the editor. Drag the range, split the timeline, remove pieces and play your highlight.</p></div>
+      <div class="web-editor" id="demo-editor" aria-label="Interactive sample clip editor">
+        <header class="web-editor-head"><div class="demo-filename"><img src="site-assets/icon.png" alt="" width="28" height="28"><span>Highlight reel.mp4</span></div><div class="demo-head-actions"><span class="demo-badge">Sample project</span><button id="demo-theme" type="button" class="demo-round" title="Switch preview appearance" aria-label="Switch preview appearance">☀</button></div></header>
+        <div class="editor-preview"><video id="demo-video" muted playsinline preload="none" poster="site-assets/gaming-still.webp" aria-label="Video preview of the sample highlight reel"><source src="site-assets/highlight-demo.mp4" type="video/mp4"></video><button class="play-overlay" id="demo-overlay" aria-label="Play selected clips" type="button"><span aria-hidden="true">▶</span></button></div>
+        <div class="editor-timeline">
+          <div class="time-readouts"><div><small>Start</small><output id="start-value">00:02.0</output></div><div class="length-readout"><small>Length</small><output id="clip-length">00:08.0</output></div><div><small>End</small><output id="end-value">00:10.0</output></div></div>
+          <div class="overview-track" id="overview-track" aria-label="Video overview"><div class="overview-film" aria-hidden="true"></div><div id="range-highlight" class="selection-outline"><button id="start-handle" class="trim-handle trim-start" type="button" role="slider" aria-label="Start trim position" aria-valuemin="0" aria-valuemax="15.8" aria-valuenow="2" title="Drag start"><span aria-hidden="true">‖</span></button><button id="end-handle" class="trim-handle trim-end" type="button" role="slider" aria-label="End trim position" aria-valuemin="0.2" aria-valuemax="16" aria-valuenow="10" title="Drag end"><span aria-hidden="true">‖</span></button></div><div id="playhead" class="overview-playhead" aria-hidden="true"></div></div>
+          <div class="track-times"><span>00:00.0</span><span id="total-time">00:16.0</span></div>
+          <div class="sequence-row"><span>V1</span><div id="segments" class="segments" aria-label="Video clips on timeline"></div></div>
+          <div class="sequence-row"><span>A1</span><div class="waveform" id="demo-waveform" aria-hidden="true"></div></div>
+        </div>
+        <div class="editor-tools"><button id="demo-play" type="button" title="Play or pause" aria-label="Play selected clips">▶</button><span class="tool-time" id="demo-clock">00:02.0</span><i></i><button id="demo-cut" type="button" title="Split at playhead">✂ <span>Cut</span></button><button id="demo-delete" type="button" title="Delete selected clip">⌫ <span>Delete</span></button><button id="demo-undo" type="button" title="Undo edit" aria-label="Undo edit">↶</button><button id="demo-redo" type="button" title="Redo edit" aria-label="Redo edit">↷</button><i></i><button id="demo-mute" type="button" aria-pressed="true" title="Mute or unmute audio">♪ <span>Muted</span></button><label class="speed-control" aria-label="Playback speed"><select id="demo-speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div>
+        <div class="demo-bottom"><button id="demo-reset" type="button" class="reset-demo">Reset demo</button><span id="demo-status" role="status">Drag the handles or click the timeline to find a frame.</span><button id="demo-export" type="button" class="save-demo">Save sample clip <span aria-hidden="true">↗</span></button></div>
+      </div>
+      <p class="playground-caption">The browser demo uses fictional sample footage. Open the desktop app to edit your own files and use the full toolset.</p>
+    </section>
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <div class="section-head"><div><p class="eyebrow"><span class="rule"></span> THE CREATOR TOOLKIT</p><h2 id="features-title">From raw recording<br>to ready clip.</h2></div><p>The everyday editing tools you need to turn long footage into individual clips.</p></div>
+      <div class="features-grid">
+        <article><span class="feature-icon" aria-hidden="true">✂</span><h3>Trim & split</h3><p>Adjust start and end points, cut at the playhead, remove sections and close gaps.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">ϟ</span><h3>Fast or precise</h3><p>Copy compatible video directly for quick cuts, or re-encode for frame-accurate editing.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">♫</span><h3>Sound and music</h3><p>View audio waveforms, add music, change volume, mute tracks and remove silence.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">◷</span><h3>Timing & fades</h3><p>Change speed, add fade-ins and fade-outs and refine your selected clip.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">◉</span><h3>Mark a frame</h3><p>Capture a moment, annotate it and export marked frames as images or a PDF.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">⌘</span><h3>Keyboard control</h3><p>Keep your editing flow with playback, split, undo, zoom and save shortcuts.</p></article>
+      </div>
+    </section>
+    <section class="section wrap" id="workflow" aria-labelledby="workflow-title"><div class="workflow"><div><p class="eyebrow"><span class="rule"></span> QUICK START</p><h2 id="workflow-title">Three steps.<br>One highlight.</h2></div><ol><li><span>01</span><div><h3>Open a recording</h3><p>Drag a video or audio file into CapClip.</p></div></li><li><span>02</span><div><h3>Edit the moment</h3><p>Set the range, cut unwanted pieces, and fine-tune the sound.</p></div></li><li><span>03</span><div><h3>Save your clip</h3><p>Use Save clip to export a separate file, ready for your next project.</p></div></li></ol></div></section>
+    <section id="download" class="download-section wrap"><div class="download-card"><div><img src="site-assets/icon.png" alt="" width="68" height="68"><p class="eyebrow">AVAILABLE NOW · V1.0.0</p><h2>Start creating<br>your next clip.</h2><p>One Windows x64 installer, with the media engine and runtime included. No account required. English, French, Arabic and Spanish included.</p></div><div class="download-actions"><a class="button primary" href="https://github.com/iaMO3/CapClip/releases/download/v1.0.0/CapClip-1.0.0-Windows-x64-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg>Download CapClip</a><a class="button secondary" href="https://github.com/iaMO3/CapClip/releases/latest">Release details <span aria-hidden="true">↗</span></a><small>130 MiB · Windows x64 · Unsigned installer</small></div></div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="./"><img src="site-assets/icon.png" width="30" height="30" alt="">CapClip<span class="brand-dot">.</span></a><p>By MO3. Based on <a href="https://github.com/KnifeLemon/Filee">Filee</a>. MIT source license.</p><div><a href="https://github.com/iaMO3/CapClip">Source</a><a href="https://github.com/iaMO3/CapClip/releases/latest">Releases</a><a href="https://github.com/iaMO3/CapClip/blob/main/THIRD-PARTY-NOTICES.md">Notices</a></div></footer>
+</body>
+</html>

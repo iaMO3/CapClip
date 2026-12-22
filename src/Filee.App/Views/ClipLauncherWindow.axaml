@@ -1,0 +1,105 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:c="using:Filee.App.Controls"
+        x:Class="Filee.App.Views.ClipLauncherWindow"
+        Title="CapClip" Icon="avares://Filee/Assets/Icons/capclip.ico"
+        Width="740" Height="515" MinWidth="650" MinHeight="480"
+        WindowStartupLocation="CenterScreen" WindowDecorations="None"
+        Background="Transparent" TransparencyLevelHint="Transparent" CanResize="False">
+  <Window.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.ThemeDictionaries>
+        <ResourceDictionary x:Key="Light">
+          <LinearGradientBrush x:Key="LaunchPage" StartPoint="0%,0%" EndPoint="100%,100%">
+            <GradientStop Color="#F7FAFD" Offset="0"/><GradientStop Color="#E6EFF9" Offset="1"/>
+          </LinearGradientBrush>
+          <LinearGradientBrush x:Key="LaunchWell" StartPoint="0%,0%" EndPoint="100%,100%">
+            <GradientStop Color="#EDF5FC" Offset="0"/><GradientStop Color="#F8FBFF" Offset="0.58"/><GradientStop Color="#E3EEF9" Offset="1"/>
+          </LinearGradientBrush>
+          <SolidColorBrush x:Key="LaunchOutline" Color="#ABC3DB"/>
+          <SolidColorBrush x:Key="LaunchGrid" Color="#23558AC7"/>
+          <SolidColorBrush x:Key="LaunchGlow" Color="#35558AC7"/>
+          <SolidColorBrush x:Key="LaunchAction" Color="#3269A1"/>
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="Dark">
+          <LinearGradientBrush x:Key="LaunchPage" StartPoint="0%,0%" EndPoint="100%,100%">
+            <GradientStop Color="#101419" Offset="0"/><GradientStop Color="#162332" Offset="1"/>
+          </LinearGradientBrush>
+          <LinearGradientBrush x:Key="LaunchWell" StartPoint="0%,0%" EndPoint="100%,100%">
+            <GradientStop Color="#1C3147" Offset="0"/><GradientStop Color="#16232E" Offset="0.58"/><GradientStop Color="#101B27" Offset="1"/>
+          </LinearGradientBrush>
+          <SolidColorBrush x:Key="LaunchOutline" Color="#466581"/>
+          <SolidColorBrush x:Key="LaunchGrid" Color="#2A75A7D8"/>
+          <SolidColorBrush x:Key="LaunchGlow" Color="#3D7AB6F0"/>
+          <SolidColorBrush x:Key="LaunchAction" Color="#ABCFF3"/>
+        </ResourceDictionary>
+      </ResourceDictionary.ThemeDictionaries>
+      <StreamGeometry x:Key="Launch.Media">M4 3H20Q22 3 22 5V19Q22 21 20 21H4Q2 21 2 19V5Q2 3 4 3Z M6 5H18V19H6Z M3 7H5V9H3Z M3 15H5V17H3Z M19 7H21V9H19Z M19 15H21V17H19Z M9 8L16 12L9 16Z</StreamGeometry>
+      <StreamGeometry x:Key="Launch.Open">M12 3L17 8H14V15H10V8H7Z M4 15H7V19H17V15H20V20Q20 22 18 22H6Q4 22 4 20Z</StreamGeometry>
+      <StreamGeometry x:Key="Launch.Close">M5.3 4 12 10.7 18.7 4 20 5.3 13.3 12 20 18.7 18.7 20 12 13.3 5.3 20 4 18.7 10.7 12 4 5.3Z</StreamGeometry>
+      <StreamGeometry x:Key="Launch.Minimize">M4 11H20V13H4Z</StreamGeometry>
+      <StreamGeometry x:Key="Launch.Check">M12 2 21 6V12Q21 18 12 22Q3 18 3 12V6Z M10 15L17 8L15.5 6.5L10 12L7.5 9.5L6 11Z</StreamGeometry>
+    </ResourceDictionary>
+  </Window.Resources>
+  <Window.Styles>
+    <Style Selector="Button.launch-chrome">
+      <Setter Property="Width" Value="36"/><Setter Property="Height" Value="36"/>
+      <Setter Property="Padding" Value="0"/><Setter Property="CornerRadius" Value="10"/>
+      <Setter Property="Background" Value="Transparent"/><Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style Selector="Border.drop-active"><Setter Property="BorderBrush" Value="{DynamicResource AccentBrush}"/><Setter Property="BorderThickness" Value="2"/></Style>
+  </Window.Styles>
+  <Border Background="{DynamicResource LaunchPage}" BorderBrush="{DynamicResource LaunchOutline}"
+          BorderThickness="1" CornerRadius="23" Margin="10" ClipToBounds="True" BoxShadow="0 12 26 0 #44000000">
+    <Grid RowDefinitions="76,*,72" Margin="23,14,23,10">
+      <Grid Grid.Row="0" ColumnDefinitions="*,Auto" VerticalAlignment="Center">
+        <Border Background="Transparent" PointerPressed="OnHeaderPressed" Padding="5,0,4,4">
+          <StackPanel Orientation="Horizontal" Spacing="13" VerticalAlignment="Center">
+            <Image Source="avares://Filee/Assets/Icons/capclip.png" Width="51" Height="51"/>
+            <StackPanel VerticalAlignment="Center" Spacing="0">
+              <TextBlock Text="CapClip" FontSize="28" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}"/>
+              <TextBlock Text="{DynamicResource capclip.by_digital_rise}" FontSize="11" Foreground="{DynamicResource LaunchAction}"/>
+            </StackPanel>
+          </StackPanel>
+        </Border>
+        <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="5" VerticalAlignment="Center">
+          <c:CapClipLanguageSlider x:Name="LanguageSelector" VerticalAlignment="Center"/>
+          <c:CapClipThemeSlider x:Name="ThemeSelector" VerticalAlignment="Center"/>
+          <Button Classes="launch-chrome" Click="OnMinimize" ToolTip.Tip="{DynamicResource capclip.minimize}" AutomationProperties.Name="{DynamicResource capclip.minimize}"><PathIcon Width="15" Height="15" Data="{StaticResource Launch.Minimize}" Foreground="{DynamicResource TextSecondaryBrush}"/></Button>
+          <Button Classes="launch-chrome" Click="OnClose" ToolTip.Tip="{DynamicResource common.close}" AutomationProperties.Name="{DynamicResource common.close}"><PathIcon Width="14" Height="14" Data="{StaticResource Launch.Close}" Foreground="{DynamicResource TextSecondaryBrush}"/></Button>
+        </StackPanel>
+      </Grid>
+      <Border x:Name="DropZone" Grid.Row="1" CornerRadius="19" BorderThickness="1" BorderBrush="{DynamicResource LaunchOutline}"
+              Background="{DynamicResource LaunchWell}" ClipToBounds="True" DragDrop.AllowDrop="True">
+        <Grid>
+          <Canvas IsHitTestVisible="False" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Opacity="0.85">
+            <Path Stroke="{DynamicResource LaunchGrid}" StrokeThickness="1" Data="M0 40H672 M0 80H672 M0 120H672 M0 160H672 M0 200H672 M0 240H672 M0 280H672 M0 320H672 M40 0V340 M80 0V340 M120 0V340 M160 0V340 M200 0V340 M240 0V340 M280 0V340 M320 0V340 M360 0V340 M400 0V340 M440 0V340 M480 0V340 M520 0V340 M560 0V340 M600 0V340 M640 0V340" />
+            <Path Stroke="{DynamicResource LaunchOutline}" StrokeThickness="1.5" Data="M17 43V17H43 M629 17H655V43 M17 272V298H43 M629 298H655V272" />
+          </Canvas>
+          <Border Width="150" Height="150" CornerRadius="75" Background="{DynamicResource LaunchGlow}" Opacity="0.22" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,15,0,0" IsHitTestVisible="False"/>
+          <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="12" Margin="18,12">
+            <Border Width="78" Height="78" CornerRadius="23" Background="{DynamicResource AccentSoftBrush}" BorderBrush="{DynamicResource LaunchOutline}" BorderThickness="1" HorizontalAlignment="Center">
+              <PathIcon Width="37" Height="37" Data="{StaticResource Launch.Media}" Foreground="{DynamicResource LaunchAction}" HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+            <StackPanel Spacing="5">
+              <TextBlock Text="{DynamicResource capclip.drop}" FontSize="26" FontWeight="SemiBold" TextAlignment="Center" Foreground="{DynamicResource TextPrimaryBrush}" />
+              <TextBlock Text="{DynamicResource capclip.formats}" FontSize="12" TextAlignment="Center" TextWrapping="Wrap" Foreground="{DynamicResource TextSecondaryBrush}" />
+            </StackPanel>
+            <Button x:Name="OpenButton" Classes="accent" Click="OnOpen" CornerRadius="13" Padding="25,12" HorizontalAlignment="Center" MinWidth="195" AutomationProperties.Name="{DynamicResource capclip.open}">
+              <StackPanel Orientation="Horizontal" Spacing="10"><PathIcon Width="16" Height="16" Data="{StaticResource Launch.Open}"/><TextBlock Text="{DynamicResource capclip.open}" FontSize="15" FontWeight="SemiBold"/></StackPanel>
+            </Button>
+          </StackPanel>
+        </Grid>
+      </Border>
+      <Grid Grid.Row="2" ColumnDefinitions="*,Auto" VerticalAlignment="Center" Margin="5,7,5,0">
+        <StackPanel Orientation="Horizontal" Spacing="9" VerticalAlignment="Center">
+          <Border Width="30" Height="30" CornerRadius="9" Background="{DynamicResource AccentSoftBrush}"><PathIcon Width="16" Height="16" Data="{StaticResource Launch.Check}" Foreground="{DynamicResource LaunchAction}" /></Border>
+          <TextBlock x:Name="StatusText" Text="{DynamicResource capclip.ready}" FontSize="12" VerticalAlignment="Center" TextWrapping="Wrap" MaxWidth="470" Foreground="{DynamicResource TextSecondaryBrush}" />
+        </StackPanel>
+        <StackPanel Grid.Column="1" Spacing="1" VerticalAlignment="Center" HorizontalAlignment="Right">
+          <TextBlock Text="v1.0.0" FontSize="12" FontWeight="SemiBold" TextAlignment="Right" Foreground="{DynamicResource LaunchAction}" />
+        </StackPanel>
+      </Grid>
+    </Grid>
+  </Border>
+</Window>

@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest an improvement to CapClip
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would improve your editing workflow?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Describe how it should work

@@ -1,0 +1,17 @@
+name: Media format request
+description: Request support for a video or audio format
+labels: [enhancement]
+body:
+  - type: input
+    id: format
+    attributes:
+      label: Media format and extension
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Describe the source and edit workflow
+      description: Provide a small non-private sample if possible.
+    validations:
+      required: true
