@@ -186,7 +186,7 @@ impl CapClip {
         ctx.set_fonts(fonts);
         let icon = Frame::from_image(
             image::load_from_memory(include_bytes!(
-                "../../src/Filee.App/Assets/Icons/capclip.png"
+                "../assets/capclip.png"
             ))
             .unwrap(),
         );

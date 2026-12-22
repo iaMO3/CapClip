@@ -1,10 +1,8 @@
 # Contributing to CapClip
 
-CapClip focuses on short-form video and audio editing for creators. Contributions to the standalone launcher, appearance controls, language support, clip workflow and documentation are welcome.
+Contributions to the Rust desktop editor, appearance controls, language support, clipping workflows and website are welcome.
 
-- Report reproducible issues using the GitHub issue form and include the app version, Windows version and media format. Create a synthetic sample if sharing a recording would disclose personal data.
-- For issues in the original Filee conversion or editing engine, check the upstream project before submitting duplicate reports.
-- Build using the .NET 10 SDK. The Windows setup can be built with `build/capclip/Build-CapClip.ps1` and the FFmpeg shared build.
-- Keep upstream license and third-party notices intact. Translate new CapClip UI text into English, French, Arabic and Spanish.
-
-For context from the original project, see [CONTRIBUTING.upstream.md](CONTRIBUTING.upstream.md) and [Filee](https://github.com/KnifeLemon/Filee).
+- Report reproducible issues using the GitHub issue form. Include the CapClip version, Windows version and media format. Share a synthetic sample wherever possible.
+- Build and test the application using the Windows MSVC Rust toolchain. See [the native build instructions](native/README.md).
+- Build the Windows setup with [Build-Native.ps1](build/capclip/Build-Native.ps1), NSIS and the documented FFmpeg shared build.
+- Preserve the MIT license and third-party notices. Translate new interface strings into English, French, Arabic and Spanish.

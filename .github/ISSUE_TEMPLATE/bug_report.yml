@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: CapClip version and Windows version
-      placeholder: CapClip 1.0.0, Windows 11 x64
+      placeholder: CapClip 2.0.0, Windows 11 x64
     validations:
       required: true
   - type: textarea

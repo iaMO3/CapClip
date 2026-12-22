@@ -8,7 +8,7 @@ mod ui;
 
 fn main() -> eframe::Result {
     let icon = image::load_from_memory(include_bytes!(
-        "../../src/Filee.App/Assets/Icons/capclip.png"
+        "../assets/capclip.png"
     ))
     .expect("embedded app icon")
     .into_rgba8();

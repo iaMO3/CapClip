@@ -86,7 +86,8 @@ CapClip 2.0 uses Rust, egui, and external FFmpeg processes. Install the Windows 
 .\build\capclip\Build-Native.ps1 -FFmpegDirectory "C:\path\to\ffmpeg" -NsisCompiler "C:\path\to\makensis.exe"
 ```
 
-See [native/README.md](native/README.md) for the native build and test instructions. The original Filee-derived 1.x implementation is retained in the repository and documented in [CAPCLIP.md](CAPCLIP.md).
+See [native/README.md](native/README.md) for the native build and test instructions.
+
 ## Contributing
 
 Have a reproducible issue or a workflow improvement in mind? Open an [issue](https://github.com/iaMO3/CapClip/issues) with your Windows version, CapClip version, file format, and steps to reproduce. Please avoid uploading private recordings or logs containing personal file paths.
@@ -95,4 +96,4 @@ Have a reproducible issue or a workflow improvement in mind? Open an [issue](htt
 
 CapClip is by **MO3**, with Digital Rise branding. The earlier editor and its design are derived from [Filee](https://github.com/KnifeLemon/Filee) by Myeonggu Kim (KnifeLemon) and its contributors, licensed under MIT. The original copyright and source license remain in [LICENSE](LICENSE). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for dependency notices.
 
-The Windows installer bundles an unmodified Gyan FFmpeg 9.1 shared build under GPLv3. FFmpeg's build README, license, and exact source revision are linked in [CAPCLIP.md](CAPCLIP.md), and its source archive is available in the release assets. FFmpeg is invoked as an external program. The project is independent of YouTube and the other platforms creators publish to.
+The Windows installer bundles an unmodified Gyan FFmpeg 9.1 shared build under GPLv3. FFmpeg's [build README](third-party/ffmpeg/BUILD-README.txt) and [license](third-party/ffmpeg/LICENSE) are included in the repository, and its source archive is available in the release assets. FFmpeg is invoked as an external program. The project is independent of YouTube and the other platforms creators publish to.
