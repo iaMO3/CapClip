@@ -75,8 +75,7 @@ The editor supports numerous video and audio formats through FFmpeg. Fast cuts c
 CapClip 2.0.0 is the native Rust edition for Windows x64.
 
 - [CapClip Windows x64 installer](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-2.0.0-Windows-x64-Setup.exe)
-- [FFmpeg source snapshot, build information and license](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-FFmpeg-9.1-Source.zip)
-- [SHA-256 checksums](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-SHA256SUMS.txt)
+The setup includes the editor and media tools. Download and run it to start editing.
 
 ## Build from source
 
@@ -96,4 +95,4 @@ Have a reproducible issue or a workflow improvement in mind? Open an [issue](htt
 
 CapClip is by **MO3**, with Digital Rise branding. The earlier editor and its design are derived from [Filee](https://github.com/KnifeLemon/Filee) by Myeonggu Kim (KnifeLemon) and its contributors, licensed under MIT. The original copyright and source license remain in [LICENSE](LICENSE). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for dependency notices.
 
-The Windows installer bundles an unmodified Gyan FFmpeg 9.1 shared build under GPLv3. FFmpeg's [build README](third-party/ffmpeg/BUILD-README.txt) and [license](third-party/ffmpeg/LICENSE) are included in the repository, and its source archive is available in the release assets. FFmpeg is invoked as an external program. The project is independent of YouTube and the other platforms creators publish to.
+The Windows installer bundles an unmodified Gyan FFmpeg 9.1 shared build under GPLv3. FFmpeg's [build README](third-party/ffmpeg/BUILD-README.txt) and [license](third-party/ffmpeg/LICENSE) are included in the repository, and its [corresponding source archive](third-party/ffmpeg/CapClip-FFmpeg-9.1-Source.zip) is included alongside the build information. FFmpeg is invoked as an external program. The project is independent of YouTube and the other platforms creators publish to.

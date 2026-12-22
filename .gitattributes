@@ -13,3 +13,10 @@
 *.woff2 binary
 *.mp4 binary
 *.bmp binary
+
+# Language statistics for the desktop application
+native/**/*.rs linguist-language=Rust
+docs/** linguist-documentation=true
+build/** linguist-detectable=false
+third-party/** linguist-vendored=true
+third-party/ffmpeg/*.zip binary

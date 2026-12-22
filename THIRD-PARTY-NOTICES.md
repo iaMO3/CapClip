@@ -13,7 +13,7 @@ The installer bundles an unmodified Gyan FFmpeg 9.1 Windows x64 shared build und
 - [FFmpeg license](third-party/ffmpeg/LICENSE)
 - [Build information](third-party/ffmpeg/BUILD-README.txt)
 - [Source revision](https://github.com/FFmpeg/FFmpeg/commit/74e4393595)
-- [Corresponding source archive](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-FFmpeg-9.1-Source.zip)
+- [Corresponding source archive](https://github.com/iaMO3/CapClip/raw/refs/heads/main/third-party/ffmpeg/CapClip-FFmpeg-9.1-Source.zip)
 
 ## Website
 
