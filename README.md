@@ -72,7 +72,7 @@ The editor supports numerous video and audio formats through FFmpeg. Fast cuts c
 
 ## Downloads
 
-CapClip 2.0.0 is the native Rust edition for Windows x64. The previous [1.0.0 release](https://github.com/iaMO3/CapClip/releases/tag/v1.0.0) remains available.
+CapClip 2.0.0 is the native Rust edition for Windows x64.
 
 - [CapClip Windows x64 installer](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-2.0.0-Windows-x64-Setup.exe)
 - [FFmpeg source snapshot, build information and license](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-FFmpeg-9.1-Source.zip)
