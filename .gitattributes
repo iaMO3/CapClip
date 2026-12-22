@@ -14,8 +14,9 @@
 *.mp4 binary
 *.bmp binary
 
-# Language statistics for the desktop application
-native/**/*.rs linguist-language=Rust
+# Language statistics for the Rust desktop application
+* linguist-detectable=false
+*.rs linguist-language=Rust linguist-detectable=true
 docs/** linguist-documentation=true
 build/** linguist-detectable=false
 third-party/** linguist-vendored=true
