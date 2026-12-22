@@ -1,6 +1,6 @@
 # CapClip Native
 
-CapClip 2.0 is a Windows x64 editor written in Rust, using egui for the desktop interface and FFmpeg for media decoding and exporting. Media stays on your computer.
+CapClip 1.0.0 is a Windows x64 editor written in Rust, using egui for the desktop interface and FFmpeg for media decoding and exporting. Media stays on your computer.
 
 ## Build
 

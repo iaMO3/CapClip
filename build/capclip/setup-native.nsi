@@ -1,7 +1,7 @@
 Unicode true
 !include "MUI2.nsh"
 !define APP "CapClip"
-!define VERSION "2.0.0"
+!define VERSION "1.0.0"
 !define UNINSTALL "Software\Microsoft\Windows\CurrentVersion\Uninstall\CapClip"
 Name "${APP}"
 OutFile "${OUTPUT}"
@@ -11,7 +11,7 @@ SetCompressor /SOLID lzma
 SetCompressorDictSize 32
 Icon "${ICON}"
 UninstallIcon "${ICON}"
-VIProductVersion "2.0.0.0"
+VIProductVersion "1.0.0.0"
 VIAddVersionKey "ProductName" "CapClip"
 VIAddVersionKey "FileDescription" "CapClip standalone installer"
 VIAddVersionKey "FileVersion" "${VERSION}"

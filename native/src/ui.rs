@@ -185,10 +185,7 @@ impl CapClip {
         }
         ctx.set_fonts(fonts);
         let icon = Frame::from_image(
-            image::load_from_memory(include_bytes!(
-                "../assets/capclip.png"
-            ))
-            .unwrap(),
+            image::load_from_memory(include_bytes!("../assets/capclip.png")).unwrap(),
         );
         let engine = Engine::discover();
         let (worker, frames) = crate::preview::frame_worker(engine.clone());
@@ -1231,7 +1228,11 @@ impl CapClip {
                 Color32::from_rgb(70, 97, 124)
             }));
             ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
-                ui.label(RichText::new("v2.0.0").size(12.).color(BLUE));
+                ui.label(
+                    RichText::new(concat!("v", env!("CARGO_PKG_VERSION")))
+                        .size(12.)
+                        .color(BLUE),
+                );
             });
         });
     }

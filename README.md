@@ -5,7 +5,7 @@
 **A free, open-source Windows clip editor for video editors, content creators, clippers, and YouTubers.** The desktop editor is built in Rust with a compact native interface and bundled FFmpeg media tools. Turn recordings into highlights with timeline trimming, precise cuts, sound controls, music, and quick local exports.
 
 <p align="center">
-  <a href="https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-2.0.0-Windows-x64-Setup.exe"><img src="docs/site-assets/download.svg" width="250" alt="Download CapClip for Windows x64"></a>
+  <a href="https://github.com/iaMO3/CapClip/releases/download/v1.0.0/CapClip-1.0.0-Windows-x64-Setup.exe"><img src="docs/site-assets/download.svg" width="250" alt="Download CapClip for Windows x64"></a>
 </p>
 <p align="center"><a href="https://iamo3.github.io/CapClip/">Product website</a> · <a href="https://iamo3.github.io/CapClip/#tour">Interactive app tour</a> · <a href="#quick-start">Quick start</a> · <a href="https://github.com/iaMO3/CapClip/releases/latest">Releases</a></p>
 
@@ -72,14 +72,14 @@ The editor supports numerous video and audio formats through FFmpeg. Fast cuts c
 
 ## Downloads
 
-CapClip 2.0.0 is the native Rust edition for Windows x64.
+CapClip 1.0.0 is the native Rust edition for Windows x64.
 
-- [CapClip Windows x64 installer](https://github.com/iaMO3/CapClip/releases/download/v2.0.0/CapClip-2.0.0-Windows-x64-Setup.exe)
+- [CapClip Windows x64 installer](https://github.com/iaMO3/CapClip/releases/download/v1.0.0/CapClip-1.0.0-Windows-x64-Setup.exe)
 The setup includes the editor and media tools. Download and run it to start editing.
 
 ## Build from source
 
-CapClip 2.0 uses Rust, egui, and external FFmpeg processes. Install the Windows MSVC Rust toolchain and Visual Studio C++ build tools to compile it. For the Windows installer, use NSIS and the documented FFmpeg shared build.
+CapClip 1.0 uses Rust, egui, and external FFmpeg processes. Install the Windows MSVC Rust toolchain and Visual Studio C++ build tools to compile it. For the Windows installer, use NSIS and the documented FFmpeg shared build.
 
 ```powershell
 .\build\capclip\Build-Native.ps1 -FFmpegDirectory "C:\path\to\ffmpeg" -NsisCompiler "C:\path\to\makensis.exe"

@@ -49,7 +49,7 @@ $uninstall = Join-Path $work 'uninstall-files.nsh'
 $fileLines = Get-ChildItem -LiteralPath $stage -Recurse -File | ForEach-Object { '  Delete /REBOOTOK "$INSTDIR\' + $_.FullName.Substring($stage.Length + 1) + '"' }
 $dirLines = Get-ChildItem -LiteralPath $stage -Recurse -Directory | Sort-Object FullName -Descending | ForEach-Object { '  RMDir /REBOOTOK "$INSTDIR\' + $_.FullName.Substring($stage.Length + 1) + '"' }
 $fileLines + $dirLines | Set-Content -LiteralPath $uninstall -Encoding utf8
-$setup = Join-Path $output 'CapClip-2.0.0-Windows-x64-Setup.exe'
+$setup = Join-Path $output 'CapClip-1.0.0-Windows-x64-Setup.exe'
 $icon = Join-Path $repo 'native\assets\capclip.ico'
 $welcome = Join-Path $PSScriptRoot 'capclip-welcome.bmp'
 & $compiler "/DOUTPUT=$setup" "/DSTAGE=$stage" "/DICON=$icon" "/DWELCOME=$welcome" "/DUNINSTALL_FILES=$uninstall" (Join-Path $PSScriptRoot 'setup-native.nsi')

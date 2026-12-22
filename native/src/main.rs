@@ -7,11 +7,9 @@ mod preview;
 mod ui;
 
 fn main() -> eframe::Result {
-    let icon = image::load_from_memory(include_bytes!(
-        "../assets/capclip.png"
-    ))
-    .expect("embedded app icon")
-    .into_rgba8();
+    let icon = image::load_from_memory(include_bytes!("../assets/capclip.png"))
+        .expect("embedded app icon")
+        .into_rgba8();
     let (width, height) = icon.dimensions();
     let viewport = eframe::egui::ViewportBuilder::default()
         .with_title("CapClip")
